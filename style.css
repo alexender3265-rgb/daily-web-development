@@ -155,6 +155,7 @@ input:focus{
 }
 .contact button{
     margin-left:45%;
+    margin-bottom: 30px;
     padding: 5px;
     width: 80px;
     margin-top: 20px;
@@ -162,10 +163,12 @@ input:focus{
     outline: none;
     cursor: pointer;
     background: linear-gradient( to top, rgba(56, 56, 134, 0.76), rgba(123, 59, 111, 0.066));
-    transition: background-position 0.4s ease, transform 0.2s ease;
+    transition: 0.3s;
 }
 button:hover{
   transform: scale(1.05);
+  background-color: #3c6d7e;
+  width: 85px;
 }
 .contact h2{
     display: flex;
@@ -183,3 +186,51 @@ button:hover{
     resize: none;
      height: 150px;
 }
+
+/*End of contact section
+------------------------*/
+
+/*Started footer section*/
+
+
+
+.footer-section h2{
+   display: flex;
+   justify-content: center;
+   margin-top: 100px;
+   padding-top: 40px;
+}
+
+.footer-section{
+    background-color: antiquewhite;
+    min-height: 50vh;
+}
+.media{
+      display: flex;
+    align-items: center;
+    justify-content: center;
+     background-color:  #1c343d;
+     min-height:28vh;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin: 70px auto 0;
+    
+}
+.media a{
+    display: inline-block;
+    text-decoration: none;
+    padding: 10px;
+    font-weight: 700;
+    font-size: large;
+    color: wheat;
+    border-radius: 50px;
+    box-shadow: 0 10px 12px black;
+    background-color: blueviolet;
+    transition: 0.3s;
+}
+.media a:hover{
+transform: translateY(-5px);
+}
+
+
+
