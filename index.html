@@ -7,26 +7,30 @@
     <link rel="stylesheet" href="style.css">
      <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 </head>
-<body>
+<body id="home">
+
     <section class="nav-bar">
         <div class="container">
             <div class="main-colum">
             <div class="left-colum">
                 <h2>
-                    <a href="#">Learn &<span>Build</span></a>
+                    <!-- পরিবর্তন ২: লোগোর href="#" বদলে "#home" করলাম -->
+                    <a href="#home">Learn &<span>Build</span></a>
                 </h2>
             </div>
             <div class="right-colum">
-                <a href="#">Home</a>
-                <a href="#">About</a>
-                <a href="#">Portfolio</a>
-                <a href="#">Service</a>
+                <!-- পরিবর্তন ৩: প্রতিটা লিংকের নাম ছোট হাতের অক্ষরে -->
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skill">Skill</a>
+                <a href="#contact">Contact</a>
             </div>
         </div>
         </div>
     </section>
 
-    <section class="slider">
+    <!-- পরিবর্তন ৪: About me সেকশনে id="about" দিলাম -->
+    <section id="about" class="slider">
         <div class="caption">
             <h1>About me..</h1>
             <h2>I am Safayat-Al Islam</h2>
@@ -40,15 +44,16 @@
             
         </div>
         <div class="image">
-            <img src="git-image/Professional Studio Headshot.png" alt="">
+            <img src="git-image/Professional Studio Headshot.png" alt="Safayat-Al Islam">
         </div>
     </section>
 
     <!---  Eita amar card section -->
+        <!-- পরিবর্তন ৫: Skill লেখার div-এ id="skill" দিলাম -->
         <div class="skill">
             <h2>Skill Section</h2>
         </div>
-    <section class="card">
+    <section  id="skill" class="card">
 
     <div class="my-card">
          <h3>
@@ -82,8 +87,7 @@
         <button>Learn more</button>
     </div>
 
-    
-    </div>
+    <!-- পরিবর্তন ৭: এখানে একটা বাড়তি </div> ছিল, মুছে দিয়েছি -->
 </section>
 
 <section class="card-2">
@@ -121,8 +125,9 @@
             
 </section>
 
-<section class="contact">
-    <h2>Contact way.</h2>
+<!-- পরিবর্তন ６: Contact সেকশনে id="contact" দিলাম -->
+<section id="contact" class="contact">
+    <h2>Lets work together.</h2>
     <form>
          <div class="frome">
             <label for="Name">Name</label>
@@ -135,18 +140,19 @@
           </div>
 
          <div class="frome">
-            <label for="Massege"> Massege</label>
-        <textarea name="userMassege" id="Massege" placeholder="Type Massege"></textarea>
+            <label for="Massege">Message</label>
+        <textarea name="userMassege" id="Massege" placeholder="Type Message"></textarea>
         </div>
         <button>Submit</button>
     </form>
 </section>
 
 <footer class="footer-section">
-    <h2>Lets work togather</h3>
+    <!-- পরিবর্তন ৭: </h3> ভুল ছিল, </h2> করেছি -->
+    <h2>Contact way</h2>
         <div class="media">
-            <a href="#">facbook</a>
-            <a href="#">twiter</a>
+            <a href="#">facebook</a>
+            <a href="#">twitter</a>
             <a href="#">git-hub</a>
             <a href="#">Fiverr</a>
         </div>
