@@ -196,18 +196,18 @@ button:hover{
    padding-top: 40px;
 }
 .footer-section{
-    background-color: antiquewhite;
+    background-color: #3c6d7e;
     min-height: 50vh;
 }
 .media{
       display: flex;
     align-items: center;
     justify-content: center;
-     background-color:  #1c343d;
-     min-height:28vh;
     flex-wrap: wrap;
     gap: 40px;
+    padding-bottom: 40px;
     margin: 70px auto 0;
+     border-bottom:2px solid red
 }
 .media a{
     display: inline-block;
@@ -223,4 +223,15 @@ button:hover{
 }
 .media a:hover{
 transform: translateY(-5px);
+}
+.copyright{
+    display:inline-block;
+    display: flex;
+    justify-content:space-around
+}
+.copyright p{
+    color:#fff;
+   margin-top: 30px;
+  font-size:1rem;
+  cursor:pointer;
 }
